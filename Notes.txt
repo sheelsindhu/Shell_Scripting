@@ -1,0 +1,65 @@
+🎖️ls -l this will gives you access of the file and it will be like this something below this 
+   -rw-rw-r-- 1 Devops Devops  0 Sep 15 12:33 Notes.txt 
+
+   so here first '-' means file.if it were a directory, it would be d and if it were a symbolic link, it would be l
+   The next 9 characters: rw-rw-r--
+   These 9 characters are split into 3 groups of 3 characters, each representing the permissions for a different user group.
+    1. Owner (first rw-)
+    r: read permission — The owner of the file can read the file.
+    w: write permission — The owner can modify the file.
+    -: no execute permission — The owner cannot execute the file as a program.
+    
+    2. Group (second rw-)
+    r: read permission — Users in the same group as the file can read the file.
+    w: write permission — Users in the same group can modify the file.
+    -: no execute permission — Users in the same group cannot execute the file.
+
+    3. Others (third r--)
+    r: read permission — All other users (who are not the owner or in the group) can read the file.
+    -: no write permission — Other users cannot modify the file.
+    -: no execute permission — Other users cannot execute the file.
+
+🎖️Basics:
+    -For single line Comment use-# 
+    -For multi line Comment
+        << Comment
+        Write your comment 
+        comment
+    - To see users cat /etc/passwd
+    - To add user <sudo useradd "username">
+    - To set password <sudo passwd username>
+    - To delete user <sudo userdel username>
+    - To delete a file <rm filename>
+    - To delete a dir <rmdir directoryname> || <rm -r mydir>
+    
+    -Variables:
+       ✅ In Bash, when assigning a value to a variable, you should not have spaces around the = sign.
+    
+    -Argument
+    ./example.sh raju ram shyam
+       -here ./example.sh is arg[0]
+       raju is arg[1]
+       ram --> arg[2]
+       shyam --> arg[3]
+    
+    -Conditional(if,else,elif)
+     ✅ You must have spaces after [[ and before ]], and also between then.
+    
+    -Loop
+     ✅ You must have spaces after (( and before )) 
+     Syntex:
+        for (( i=0;i<6;i++ ))
+        do
+            echo "Number $i"
+        done
+     Syntex:
+        num=0
+        while  (($num -le 5 )) 
+        do
+          echo " Hello!! "
+          num=$((num +1))
+        done
+
+♦️ <= in a numeric comparison. In Bash, you cannot use <= inside [[ ... ]] for comparing numbers.
+    
+
